@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="dprs.app.client/dprs.app.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="DPRS.App.Server/DPRS.App.Server.csproj" />
+</Solution>

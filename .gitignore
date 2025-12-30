@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# ASP.NET
+bin/
+obj/
+
+# React / Vite
+node_modules/
+dist/
+
+# Environment
+.env
